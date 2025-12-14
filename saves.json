@@ -1,0 +1,27 @@
+{
+    "player": {
+    "name": "The Venator",
+    "HP": 100,
+    "ATK": 10,
+    "stamina": 30,
+    "range": 1,
+    "pos": [14, 2]
+  },
+
+  "monsters": [
+    {"type": "elemental", "name": "wooned", "HP": 20, "ATK": 6, "MANA": 10, "symbol": "E", "pos": [1, 14]},
+    {"type": "angel", "name": "halon", "HP": 30, "ATK": 4, "Faith": 15, "symbol": "A", "pos": [17, 2]}
+],
+
+
+  "traps": [
+    {"type": "Spiker", "pos": [4, 6]},
+    {"type": "Holer", "pos": [1, 12]}
+  ],
+  
+  "items": [
+    {"type": "Scimitar", "name": "Gilded Scimitar", "pos": [4, 6], "damage_boost": 5, "range_boost": 0},
+    {"type": "Glaive","name": "Blessed Glaive", "pos": [9, 3], "damage_boost": 0, "range_boost": 1}
+  ]
+}
+
